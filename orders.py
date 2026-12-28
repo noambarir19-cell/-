@@ -7,7 +7,7 @@ def add_order(name: str, count: int) -> bool:
     order_list.append({"name": name, "count": count})
     return True
 
-def sum_orders(order_list:list[dict],items:list[dict]):
+def sum_orders(order_list:list[dict]):
     sum =0
     for order in (order_list) :
       item = stock.find_item(order["name"])
