@@ -1,11 +1,12 @@
 items = [
-{"name": "Water", "price": 5, "amount": 10},
-{"name": "Bagel", "price": 9, "amount": 4},
-{"name": "Juice", "price": 7, "amount": 6},
+    {"name": "Water", "price": 5, "amount": 10},
+    {"name": "Bagel", "price": 9, "amount": 4},
+    {"name": "Juice", "price": 7, "amount": 6},
 ]
+
 def find_item(name: str) -> dict | None:
     for item in items:
-        if item["name"] == name:
+        if item["name"].lower() == name.strip().lower():
             return item
     return None
 
@@ -22,8 +23,6 @@ def restock_item(name: str, count: int) -> bool:
         return False
     item["amount"] += count
     return True
-def add_amount(name:str, count:int) -> None:
-    for item in items:
-            if item["name"] == name:
-                item["amount"] += count
-    
+
+def add_amount(name: str, count: int) -> None:
+    restock_item(name, count)
