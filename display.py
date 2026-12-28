@@ -11,5 +11,4 @@ def print_order (orders:list[dict]):
     for order in orders:
         print (f"{order["name"]}  X  {order["count"]}")
     sum = sum_orders(orders,stock.items)
-
     print(f"Total: {sum} NIS")

@@ -12,5 +12,4 @@ def sum_orders(order_list:list[dict],items:list[dict]):
     for order in (order_list) :
       item = stock.find_item(order["name"])
       sum += item["price"] * order["count"]
-        
     return sum
