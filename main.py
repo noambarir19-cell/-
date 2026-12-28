@@ -21,7 +21,7 @@ def main() -> None:
                 print("Order added")
             else:
                 print("Order failed")
-        elif choice =="3":
+        elif choice == "3":
             print_order(orders.order_list)
         elif choice == "0":
             print("Bye")
