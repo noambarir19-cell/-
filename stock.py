@@ -6,6 +6,7 @@ items = [
 
 def find_item(name: str) -> dict | None:
     for item in items:
+        if item["name"].lower == name.lower:
         if item["name"].lower() == name.strip().lower():
             return item
     return None

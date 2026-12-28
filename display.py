@@ -14,6 +14,12 @@ def print_order(orders: list[dict]):
         print("No orders yet")
         return
     for order in orders:
+
+        print (f"{order["name"]}  X  {order["count"]}")
+    sum = sum_orders(orders)
+    print(f"Total: {sum} NIS")  
+
         print(f"{order['name']}  X  {order['count']}")
     total = sum_orders(orders)
     print(f"Total: {total} NIS")
+
