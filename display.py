@@ -6,7 +6,7 @@ def show_items(items: list,) -> None:
 
 
 def name_and_amount(items:dict, name) -> None:
-    item = find_item(name)
+    item = stock.find_item(name)
     print(f"{item['name']}: {item['amount']} left")
     
 
