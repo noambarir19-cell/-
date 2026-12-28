@@ -1,11 +1,14 @@
 import display
 import orders
 import stock
+from display  import print_order
 def show_menu() -> None:
     print()
     print("1. Show items")
     print("2. New order")
+    print("3. Show receipt")
     print("5. Cancel last order")
+
     print("0. Exit")
 def main() -> None:
     while True:
@@ -20,6 +23,8 @@ def main() -> None:
                 print("Order added")
             else:
                 print("Order failed")
+        elif choice =="3":
+            print_order(orders.order_list)
         elif choice == "5":
             if not orders.order_list:
                 print("No orders to cancel")
