@@ -8,9 +8,17 @@ def find_item(name: str) -> dict | None:
         if item["name"] == name:
             return item
     return None
+
 def take_from_stock(name: str, count: int) -> bool:
     item = find_item(name)
     if item is None or count <= 0 or count > item["amount"]:
         return False
     item["amount"] -= count
+    return True
+
+def restock_item(name: str, count: int) -> bool:
+    item = find_item(name)
+    if not item or count < 1:
+        return False
+    item["amount"] += count
     return True
