@@ -5,7 +5,7 @@ items = [
 ]
 def find_item(name: str) -> dict | None:
     for item in items:
-        if item["name"] == name:
+        if item["name"].lower == name.lower:
             return item
     return None
 def take_from_stock(name: str, count: int) -> bool:
