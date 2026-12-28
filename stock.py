@@ -22,3 +22,8 @@ def restock_item(name: str, count: int) -> bool:
         return False
     item["amount"] += count
     return True
+def add_amount(name:str, count:int) -> None:
+    for item in items:
+            if item["name"] == name:
+                item["amount"] += count
+    
